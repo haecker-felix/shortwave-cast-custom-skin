@@ -1,0 +1,15 @@
+.background {
+  background: center / cover no-repeat url(background.png);
+}
+
+.logo {
+  background-image: url(logo.png);
+}
+
+.splash {
+  background: center no-repeat url(splash.png);
+}
+
+.progressBar {
+  background-color: #f5b918;
+}
